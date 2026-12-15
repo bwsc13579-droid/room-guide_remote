@@ -22,6 +22,7 @@
     var btn = e.target.closest("[data-src]");
     if (!btn) return;
     e.preventDefault();
+    viewer.classList.toggle("tall", !!btn.dataset.tall); // data-tall: 세로로 긴 이미지는 화면 폭에 맞추고 위아래로 스크롤
     show(btn.dataset.src, btn.dataset.title);
     history.pushState({ viewer: true }, "");
   });

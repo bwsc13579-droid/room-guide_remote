@@ -103,4 +103,6 @@ svg.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentCol
 .viewer-close:active { background: var(--blue); }
 .viewer-body { flex: 1; overflow: auto; display: flex; align-items: center; justify-content: center; touch-action: pinch-zoom pan-x pan-y; }
 .viewer-body img { display: block; max-width: 100%; max-height: 100%; }
+.viewer.tall .viewer-body { align-items: flex-start; }
+.viewer.tall .viewer-body img { max-height: none; }
 body.viewer-open { overflow: hidden; }
